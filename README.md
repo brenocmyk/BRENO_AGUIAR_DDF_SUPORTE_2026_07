@@ -29,7 +29,7 @@ Cada etapa possui:
 * consultas SQL com evidências;
 * materiais bônus.
 
-## Vídeo de apresentação
+## Vídeo de apresentação da step 7!
 
-Link do vídeo: `INSIRA\_O\_LINK\_AQUI`
+Link do vídeo: `https://youtu.be/s3x8faM3ul4`
 
